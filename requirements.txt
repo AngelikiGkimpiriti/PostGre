@@ -1,0 +1,17 @@
+
+---
+
+##Requirements
+
+- **PostgreSQL** (version 13 or higher recommended)
+- **Chinook database** loaded into your PostgreSQL instance  
+  You can find it here: [https://github.com/lerocha/chinook-database](https://github.com/lerocha/chinook-database)
+
+---
+
+##How to Run
+
+1. Open your terminal or command prompt.  
+2. Navigate to the directory containing your script:
+   ```bash
+   cd path/to/project

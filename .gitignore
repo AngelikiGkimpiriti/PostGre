@@ -1,0 +1,11 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# SQL backups
+*.bak
+*.tmp
+*.sql~
+
+# Environment/config files
+.env
